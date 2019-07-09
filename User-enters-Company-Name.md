@@ -1,4 +1,8 @@
-Text field <br/>
-Button `Get Started` <br/>
+Test steps:<br/>
+1. Open https://looka.com/logo-maker/
+2. Enter `Company A` to the field with the text `Enter your company name`
+3. Click on `Get started`<br/>
+Expected result: You will get to the next page where [User enters Type of Business](https://github.com/Almansherov/looka/wiki/User-enters-Type-of-Business)<br/>
 
-User sees the 48 different examples of logos. She picks the 5 of them that are most suitable for her. The chosen items change their states(checkmark appears on them) and the process bar appears showing how many items has she chosen out of 5. When she finally chooses 5 items, the button `Continue` appears instead of process bar. 
+
+
